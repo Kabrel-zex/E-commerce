@@ -1,0 +1,5 @@
+/home/kabrel-dev/Modèles/shop/back-end/src/test/java/com/shopconnect/backend/auth/AuthControllerTest.java
+/home/kabrel-dev/Modèles/shop/back-end/src/test/java/com/shopconnect/backend/common/AbstractIntegrationTest.java
+/home/kabrel-dev/Modèles/shop/back-end/src/test/java/com/shopconnect/backend/security/JwtServiceTest.java
+/home/kabrel-dev/Modèles/shop/back-end/src/test/java/com/shopconnect/backend/product/ProductServiceTest.java
+/home/kabrel-dev/Modèles/shop/back-end/src/test/java/com/shopconnect/backend/ShopConnectBackendApplicationTest.java
